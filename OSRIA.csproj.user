@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>D:\repos\OSRIA\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Actiune.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Autentificare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Inregistru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Introducere.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
